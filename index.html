@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JARVIS AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app">
+    <header>
+      <div class="logo">J.A.R.V.I.S</div>
+      <div class="status">
+        <span class="status-dot"></span>
+        SYSTEM ONLINE
+      </div>
+    </header>
+
+    <main>
+      <section class="welcome">
+        <div class="orb">
+          <div class="orb-inner"></div>
+        </div>
+        <h1>Good day, Sir.</h1>
+        <p>Your personal AI assistant is ready.</p>
+      </section>
+
+      <section class="chat" id="chat">
+        <div class="message jarvis">
+          <strong>JARVIS</strong>
+          <p>Welcome back. How may I assist you today?</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <input
+        type="text"
+        id="userInput"
+        placeholder="Message JARVIS..."
+        autocomplete="off"
+      >
+      <button id="sendButton" type="button">➤</button>
+    </footer>
+
+    <p class="footer-note">
+      JARVIS AI • PERSONAL ASSISTANT
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
